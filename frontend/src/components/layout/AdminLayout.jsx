@@ -46,7 +46,7 @@ export default function AdminLayout() {
           <button onClick={() => setOpen(true)} className="rounded-lg p-2 hover:bg-gray-100 lg:hidden" aria-label="Open menu"><Menu /></button>
           <span className="hidden text-sm text-gray-500 lg:block">GadgetHub store management</span>
           <div className="flex items-center gap-4 text-sm">
-            <a href="/" target="_blank" rel="noreferrer" className="flex items-center gap-1.5 font-semibold text-brand hover:underline"><ExternalLink size={14} /> View store</a>
+            <a href={import.meta.env.BASE_URL} target="_blank" rel="noreferrer" className="flex items-center gap-1.5 font-semibold text-brand hover:underline"><ExternalLink size={14} /> View store</a>
             <span className="font-semibold">{user?.name}</span>
           </div>
         </header>
